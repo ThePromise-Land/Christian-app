@@ -59,22 +59,21 @@ body {
     cursor: pointer;
 }
 
-/* Container to keep buttons together */
+
 .nav-buttons {
     display: flex;
-    gap: 15px; /* Space between Login and Cart button */
+    gap: 15px; 
     align-items: center;
 }
 
-/* Styling the new Go to Cart button */
+
 .btn-cart-nav {
-    background-color: #e67e22; /* A nice orange to stand out */
+    background-color: palevioletred; 
     color: white;
     border: none;
     padding: 10px 20px;
     border-radius: 5px;
     cursor: pointer;
-    font-weight: bold;
     transition: background 0.3s ease;
     display: flex;
     align-items: center;
